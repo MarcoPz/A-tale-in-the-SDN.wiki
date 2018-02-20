@@ -10,6 +10,3 @@ Mininet creates a realistic virtual network, running real kernel, switch and app
 ### (2)My goal
 Compare the traditional approach vs SDN approach.
 Considering the less favorable traditional one, some hypothetical scenarios will be considered.
-
-### (3)Scenarios
-* 
