@@ -4,3 +4,9 @@ Using the tree topology, it is possible to specify a large network. For example,
 I ran the following command:
 
 > $ sudo mn --topo tree,depth=3,fanout=4
+
+Test the reachability:
+> pingall
+
+Control the network:
+> wireshark
