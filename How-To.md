@@ -6,7 +6,7 @@ I ran the following command:
 > $ sudo mn --topo tree,depth=3,fanout=4
 
 Test the reachability:
-> pingall
+> $ pingall
 
 Control the network:
-> wireshark
+> $ wireshark
