@@ -3,4 +3,4 @@ Using the tree topology, it is possible to specify a large network. For example,
 
 I ran the following command:
 
-$ sudo mn --topo tree,depth=3,fanout=4
+> $ sudo mn --topo tree,depth=3,fanout=4
