@@ -1,1 +1,1 @@
-1. First scenarios: I will show how easy it is to add a new web server to our large network
+1. **First scenarios**: I will create my large network, a tree topology with a depth of 3 and a fanout of 4, create 21 switches and 64 hosts (and one controller) with internet connectivity
