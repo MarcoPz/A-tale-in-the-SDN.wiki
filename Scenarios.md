@@ -1,1 +1,1 @@
-1. **First scenarios**: I will create my large network, a tree topology with a depth of 3 and a fanout of 4, create 21 switches and 64 hosts (and one controller) with internet connectivity
+1. **First scenario**: I will create my large network, a tree topology with a depth of 3 and a fanout of 4, create 21 switches and 64 hosts (and one controller) with internet connectivity
