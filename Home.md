@@ -10,3 +10,9 @@ What is Mininet? An Instant Virtual Network on your Laptop (or other PC). Minine
 
 Compare the traditional approach vs SDN approach. Considering the less favorable traditional one, some hypothetical scenarios will be considered.
 
+I will go to develop different scenarios in a real context, with a large network that can be of a large office or a university department.
+
+Below you will find an image of the topology developed by me:
+
+![](https://ibb.co/k4qADH)
+
