@@ -14,5 +14,5 @@ I will go to develop different scenarios in a real context, with a large network
 
 Below you will find an image of the topology developed by me:
 
-![](https://ibb.co/k4qADH)
+![](https://imgur.com/60wx9X8)
 
