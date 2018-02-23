@@ -14,7 +14,4 @@ I will go to develop different scenarios in a real context, with a large network
 
 Below you will find an image of the topology developed by me:
 
-![](https://imgur.com/60wx9X8)
-![My Topology](https://imgur.com/60wx9X8)
-![](<blockquote class="imgur-embed-pub" lang="en" data-id="a/XOjSX"><a href="//imgur.com/XOjSX"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>)
-
+![My topology](https://i.imgur.com/PzRG7Yp.png)
