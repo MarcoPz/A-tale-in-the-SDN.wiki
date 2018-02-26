@@ -1,3 +1,3 @@
 1. **First scenario**: I will create my large network.
 2. **Second scenario**: I'll go to implement a web server in my network and run connection tests.
-3.**Third scenario**: Server listening on tcp and some clients query it.
+3. **Third scenario**: Server listening on tcp and some clients query it.
