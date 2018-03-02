@@ -1,4 +1,4 @@
-The **traditional approach** to networking is characterized by two main factors:
+The **Traditional approach** to networking is characterized by two main factors:
 
 1. Network functionality is mainly implemented in a
 dedicated appliance. In this case, ‘dedicated
@@ -28,10 +28,30 @@ i.e.:
 
 2.The plane that executes these decisions and forwards traffic (data plane)
 
-Decoupling these two planes involves leaving the data plane with network hardware and moving the control
-plane into a software layer. By abstracting the network from the hardware, policies no longer have to be
-executed on the hardware itself. Instead, the use of a centralized software application functioning as the control
-plane makes network virtualization possible.
+The benefits of software-defined networking:
+
+* Centralized network provisioning: because it abstracts the control and data planes, SDN can load-balance and distribute traffic more efficiently to prevent chokepoints, which can improve application performance.
+
+*Comprehensive infrastructure management: provisioning infrastructure (storage, servers and networks) with a central console for management.
+ 
+* Augmented automation: automation helps create a more predictable, consistent environment and promotes scalability to accommodate peaks and valleys in traffic load.
+
+* Enhanced security: while virtualization has made management more complex, having a centralized network controller can bring the reins of control back to IT professionals’ hands and create a central point of control to distribute security and policy information consistently throughout the enterprise.
+
+* Reduced operating costs: Centralized management, operational efficiency and better hardware use all enable reduced costs.
+
+* Reduced hardware management and costs: You can extend the life of existing hardware because you have shifted the decision making to the SDN controller.
+
+* Cloud-ready infrastructure: as companies move to the cloud, their infrastructure needs to be virtualized and centrally managed in order for IT professionals to build new services on top of the infrastructure. With a more flexible and scalable IT infrastructure, companies can develop and deploy new applications and services in days rather than weeks or months.
+
+The major against the sdn: Implementing networks based on software requires a large initial investment for the replacement of equipment and an overall review of the network to make it evolve towards the "software defined" abandoning the static architecture of conventional networks, not suited to the dynamic needs calculation of today's datacenter environments, campus networks and carriers.
+
+In conclusion:
+
+SDN is an emerging technology that is likely to revolutionize traditional networking business. By embracing
+network automation, organizations will save a tremendous amount of time and significantly improve a
+network’s flexibility.
+
 
 
 
