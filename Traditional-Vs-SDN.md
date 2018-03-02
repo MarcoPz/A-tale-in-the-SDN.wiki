@@ -15,7 +15,7 @@ The limitations that accompany this hardware-centric approach, such as:
 
 * Traditional architectures complicate network segmentation: a development further complicating networking matters, is the connectivity evolution that is currently taking place. In addition to tablets, PCs and smartphones, other devices such as alarm systems and security cameras will soon be linked to the internet. The predicted explosion of smart devices is accompanied by a new challenge for organizations: how to incorporate all these devices of different vendors within their network in a safe and structured manner.
 
-_In conclusion, to overcome these and other traditional networking limitations, the time has come to_
+_To overcome these and other traditional networking limitations, the time has come to_
 _introduce a new perspective on network management._
 
 **Embracing change: Software Defined Networking**
@@ -32,21 +32,21 @@ The benefits of software-defined networking:
 
 * Centralized network provisioning: because it abstracts the control and data planes, SDN can load-balance and distribute traffic more efficiently to prevent chokepoints, which can improve application performance.
 
-*Comprehensive infrastructure management: provisioning infrastructure (storage, servers and networks) with a central console for management.
+* Comprehensive infrastructure management: provisioning infrastructure (storage, servers and networks) with a central console for management.
  
 * Augmented automation: automation helps create a more predictable, consistent environment and promotes scalability to accommodate peaks and valleys in traffic load.
 
-* Enhanced security: while virtualization has made management more complex, having a centralized network controller can bring the reins of control back to IT professionals’ hands and create a central point of control to distribute security and policy information consistently throughout the enterprise.
+* Enhanced security: having a centralized network controller can bring the reins of control back to IT professionals’ hands and create a central point of control to distribute security and policy information consistently throughout the enterprise.
 
-* Reduced operating costs: Centralized management, operational efficiency and better hardware use all enable reduced costs.
+* Reduced operating costs: centralized management, operational efficiency and better hardware use all enable reduced costs.
 
-* Reduced hardware management and costs: You can extend the life of existing hardware because you have shifted the decision making to the SDN controller.
+* Reduced hardware management and costs: you can extend the life of existing hardware because you have shifted the decision making to the SDN controller.
 
-* Cloud-ready infrastructure: as companies move to the cloud, their infrastructure needs to be virtualized and centrally managed in order for IT professionals to build new services on top of the infrastructure. With a more flexible and scalable IT infrastructure, companies can develop and deploy new applications and services in days rather than weeks or months.
+* Cloud-ready infrastructure: with a more flexible and scalable IT infrastructure, companies can develop and deploy new applications and services in days rather than weeks or months.
 
 The major against the sdn: Implementing networks based on software requires a large initial investment for the replacement of equipment and an overall review of the network to make it evolve towards the "software defined" abandoning the static architecture of conventional networks, not suited to the dynamic needs calculation of today's datacenter environments, campus networks and carriers.
 
-In conclusion:
+**In conclusion:**
 
 SDN is an emerging technology that is likely to revolutionize traditional networking business. By embracing
 network automation, organizations will save a tremendous amount of time and significantly improve a
