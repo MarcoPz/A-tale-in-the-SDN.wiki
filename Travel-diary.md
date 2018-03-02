@@ -22,7 +22,7 @@ Another idea was to try to connect several hosts to one in particular through th
 When dealing with large networks, it is very convenient to have an automatic script that performs various tests.
 How to see the reachability of all nodes, note if all the hosts can successfully complete the ping between them or see all the interfaces automatically of the nodes that make up the network. To do this I created: [Scenario4.py](https://github.com/MarcoPz/A-tale-in-the-SDN/blob/master/Scenario4.py)
 
-### Mininet-WiFi
+### Mininet-WiFi:
 
 I felt ready enough to face more difficult problems. I thought that to make sure that my network was as close as possible to a real one had to have wifi connectivity. I realized the first mininet limit .. this feature was not available. So I started searching the internet for a solution to this problem, and I discovered: Mininet-WiFi.
 
