@@ -49,7 +49,7 @@ Some of the most important are:
 
 Thanks to these we can create more advanced projects.
 
-An experience I had was creating a firewall with RYU. I wanted to create a firewall and i implement it in a simpler network topology to take the first steps. The code is commented in such a way as to understand how the firewall behaves, how to add the entries inside it and how to enable them. [Scenario6.py](https://github.com/MarcoPz/A-tale-in-the-SDN/blob/master/Scenario6.py).
+An experience I had was creating a firewall with RYU. I implement it in a simpler network topology to take the first steps. The code is commented in such a way as to understand how the firewall behaves, how to add the entries inside it and how to enable them. [Scenario6.py](https://github.com/MarcoPz/A-tale-in-the-SDN/blob/master/Scenario6.py).
 
 I have not done any experience in Ravel, but I noticed it and consider it a very powerful tool as it uses a standard SQL database to represent the network.
 In Ravel, the entire network control infrastructure is implemented within a SQL database, abstractions of the network take the form of SQL views expressed by SQL queries that can be instantiated and extended on the fly.
