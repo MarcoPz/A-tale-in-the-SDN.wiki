@@ -33,7 +33,9 @@ And now? If I want something more advanced? How can I add a database to my netwo
 
 ### ..OpenFlow Controllers:
 
-An OpenFlow Controller is a type of SDN Controller that uses the OpenFlow Protocol. SDN Controllers can simplify network management, handling all communications between applications and devices to effectively manage and modify network flows to meet changing needs. In particular, OpenFlow Controllers create a central control point to oversee a variety of OpenFlow-enabled network components. The OpenFlow protocol is designed to increase flexibility by eliminating proprietary protocols from hardware vendors.
+An OpenFlow Controller is a type of SDN Controller that uses the OpenFlow Protocol. SDN Controllers can simplify network management, handling all communications between applications and devices to effectively manage and modify network flows to meet changing needs. 
+
+In particular, OpenFlow Controllers create a central control point to oversee a variety of OpenFlow-enabled network components. The OpenFlow protocol is designed to increase flexibility by eliminating proprietary protocols from hardware vendors.
 
 Some of the most important are:
 * [POX](https://github.com/noxrepo/pox)
@@ -43,9 +45,19 @@ Some of the most important are:
 * [Floodlight](http://www.projectfloodlight.org/floodlight/)
 * [Beacon](https://openflow.stanford.edu/display/Beacon/Home)
 * [OpenvSwitch](https://en.wikipedia.org/wiki/Open_vSwitch)
-* [Ravel](http://ravel-net.org/walkthrough)
+* [Ravel](http://ravel-net.org)
 
 Thanks to these we can create more advanced projects.
 
-An experience I had was creating a firewall with RYU. I created a simpler network topology to take the first steps. The code is commented in such a way as to understand how the firewall behaves, how to add the entries inside it and how to enable them. [Scenario6.py](https://github.com/MarcoPz/A-tale-in-the-SDN/blob/master/Scenario6.py).
+An experience I had was creating a firewall with RYU. I wanted to create a firewall and i implement it in a simpler network topology to take the first steps. The code is commented in such a way as to understand how the firewall behaves, how to add the entries inside it and how to enable them. [Scenario6.py](https://github.com/MarcoPz/A-tale-in-the-SDN/blob/master/Scenario6.py).
+
+I have not done any experience in Ravel, but I noticed it and consider it a very powerful tool as it uses a standard SQL database to represent the network.
+In Ravel, the entire network control infrastructure is implemented within a SQL database, abstractions of the network take the form of SQL views expressed by SQL queries that can be instantiated and extended on the fly.
+I hope this has intrigued you and I hope you want to deepen its use so I leave you this:[Ravel tutorial](http://ravel-net.org/walkthrough).
+
+### End? NO, it's just the beginning!
+
+So ends my first trip into the world of the SDN but I hope that, taking advantage of my experience, may be the beginning of yours.
+Feel free to expand, share and use my project.
+I hope this can stimulate your thirst for knowledge, thanks for coming here, I hope you enjoyed my project!
 
