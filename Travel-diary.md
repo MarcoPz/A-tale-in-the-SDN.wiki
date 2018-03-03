@@ -29,3 +29,23 @@ I realized the first mininet limit.. this feature was not available in mininet. 
 
 Mininet-WiFi is a fork of Mininet which allows the using of both WiFi Stations and Access Points. It only add wifi features and you can work with it like you were working with Mininet. [Mininet-Wifi](https://github.com/intrig-unicamp/mininet-wifi). Thanks to mininet wifi I managed to have the possibility to introduce access points and stations within my network. [Scenario5.py](https://github.com/MarcoPz/A-tale-in-the-SDN/blob/master/Scenario5.py)
 
+And now? If I want something more advanced? How can I add a database to my network? How can I add a firewall? Add a load balancer? Introducing..
+
+### ..OpenFlow Controllers:
+
+An OpenFlow Controller is a type of SDN Controller that uses the OpenFlow Protocol. SDN Controllers can simplify network management, handling all communications between applications and devices to effectively manage and modify network flows to meet changing needs. In particular, OpenFlow Controllers create a central control point to oversee a variety of OpenFlow-enabled network components. The OpenFlow protocol is designed to increase flexibility by eliminating proprietary protocols from hardware vendors.
+
+Some of the most important are:
+* [POX](https://github.com/noxrepo/pox)
+* [OpenDayLight](https://www.opendaylight.org/)
+* [RYU](http://ryu.readthedocs.io/en/latest/)
+* [FlowVisor](https://github.com/OPENNETWORKINGLAB/flowvisor/wiki)
+* [Floodlight](http://www.projectfloodlight.org/floodlight/)
+* [Beacon](https://openflow.stanford.edu/display/Beacon/Home)
+* [OpenvSwitch](https://en.wikipedia.org/wiki/Open_vSwitch)
+* [Ravel](http://ravel-net.org/walkthrough)
+
+Thanks to these we can create more advanced projects.
+
+An experience I had was creating a firewall with RYU. I created a simpler network topology to take the first steps. The code is commented in such a way as to understand how the firewall behaves, how to add the entries inside it and how to enable them. [Scenario6.py](https://github.com/MarcoPz/A-tale-in-the-SDN/blob/master/Scenario6.py).
+
