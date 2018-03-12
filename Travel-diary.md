@@ -17,17 +17,17 @@ And here I was able to build my script that builds my network topology, you can 
 
 I decided to perform some experiments on my large network just created. So I fell into the professional network systemist and I imagined to add a web server to the network and make connections from some hosts within it. This gave rise to: [Scenario2.py](https://github.com/MarcoPz/A-tale-in-the-SDN/blob/master/Scenario2.py).
 
-Another idea was to try to connect several hosts to one in particular through the TCP protocol, ie imagining a TCP server-client application scenario. You can view the script here: [Scenario3.py](https://github.com/MarcoPz/A-tale-in-the-SDN/blob/master/Scenario3.py)
+Another idea was to try to connect several hosts to one in particular through the TCP protocol, ie imagining a TCP server-client application scenario. You can view the script here: [Scenario3.py](https://github.com/MarcoPz/A-tale-in-the-SDN/blob/master/Scenario3.py).
 
 When dealing with large networks, it is very convenient to have an automatic script that performs various tests.
-How to see the reachability of all nodes, note if all the hosts can successfully complete the ping between them or see all the interfaces automatically of the nodes that make up the network. To do this I created: [Scenario4.py](https://github.com/MarcoPz/A-tale-in-the-SDN/blob/master/Scenario4.py)
+How to see the reachability of all nodes, note if all the hosts can successfully complete the ping between them or see all the interfaces automatically of the nodes that make up the network. To do this I created: [Scenario4.py](https://github.com/MarcoPz/A-tale-in-the-SDN/blob/master/Scenario4.py).
 
 ### Mininet-WiFi:
 
 I felt ready enough to face more difficult problems. I thought that to make sure that my network was as close as possible to a real one had to have wifi connectivity. 
 I realized the first mininet limit.. this feature was not available in mininet. So I started searching the internet for a solution to this problem, and I discovered: Mininet-WiFi.
 
-Mininet-WiFi is a fork of Mininet which allows the using of both WiFi Stations and Access Points. It only add wifi features and you can work with it like you were working with Mininet. [Mininet-Wifi](https://github.com/intrig-unicamp/mininet-wifi). Thanks to mininet wifi I managed to have the possibility to introduce access points and stations within my network. [Scenario5.py](https://github.com/MarcoPz/A-tale-in-the-SDN/blob/master/Scenario5.py)
+Mininet-WiFi is a fork of Mininet which allows the using of both WiFi Stations and Access Points. It only add wifi features and you can work with it like you were working with Mininet. [Mininet-Wifi](https://github.com/intrig-unicamp/mininet-wifi). Thanks to mininet wifi I managed to have the possibility to introduce access points and stations within my network. [Scenario5.py](https://github.com/MarcoPz/A-tale-in-the-SDN/blob/master/Scenario5.py).
 
 And now? If I want something more advanced? How can I add a database to my network? How can I add a firewall? Add a load balancer? Introducing..
 
@@ -38,14 +38,14 @@ An OpenFlow Controller is a type of SDN Controller that uses the OpenFlow Protoc
 In particular, OpenFlow Controllers create a central control point to oversee a variety of OpenFlow-enabled network components. The OpenFlow protocol is designed to increase flexibility by eliminating proprietary protocols from hardware vendors.
 
 Some of the most important are:
-* [POX](https://github.com/noxrepo/pox)
-* [OpenDayLight](https://www.opendaylight.org/)
-* [RYU](http://ryu.readthedocs.io/en/latest/)
-* [FlowVisor](https://github.com/OPENNETWORKINGLAB/flowvisor/wiki)
-* [Floodlight](http://www.projectfloodlight.org/floodlight/)
-* [Beacon](https://openflow.stanford.edu/display/Beacon/Home)
-* [OpenvSwitch](https://en.wikipedia.org/wiki/Open_vSwitch)
-* [Ravel](http://ravel-net.org)
+* [POX](https://github.com/noxrepo/pox);
+* [OpenDayLight](https://www.opendaylight.org/);
+* [RYU](http://ryu.readthedocs.io/en/latest/);
+* [FlowVisor](https://github.com/OPENNETWORKINGLAB/flowvisor/wiki);
+* [Floodlight](http://www.projectfloodlight.org/floodlight/);
+* [Beacon](https://openflow.stanford.edu/display/Beacon/Home);
+* [OpenvSwitch](https://en.wikipedia.org/wiki/Open_vSwitch);
+* [Ravel](http://ravel-net.org).
 
 Thanks to these we can create more advanced projects.
 
