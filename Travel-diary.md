@@ -15,7 +15,7 @@ After getting familiar with mininet, it was time to start approaching my goal an
 
 And here I was able to build my script that builds my network topology, you can find the image of my network here [See under "My goal" section](https://github.com/MarcoPz/A-tale-in-the-SDN/wiki) while the code [Scenario1.py](https://github.com/MarcoPz/A-tale-in-the-SDN/blob/master/Scenario1.py).
 
-I decided to perform some experiments on my large network just created. So I fell into the professional network systemist and I imagined to add a web server to the network and make connections from some hosts within it. This gave rise to: [Scenario2.py](https://github.com/MarcoPz/A-tale-in-the-SDN/blob/master/Scenario2.py)
+I decided to perform some experiments on my large network just created. So I fell into the professional network systemist and I imagined to add a web server to the network and make connections from some hosts within it. This gave rise to: [Scenario2.py](https://github.com/MarcoPz/A-tale-in-the-SDN/blob/master/Scenario2.py).
 
 Another idea was to try to connect several hosts to one in particular through the TCP protocol, ie imagining a TCP server-client application scenario. You can view the script here: [Scenario3.py](https://github.com/MarcoPz/A-tale-in-the-SDN/blob/master/Scenario3.py)
 
